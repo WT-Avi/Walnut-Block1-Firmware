@@ -22,6 +22,8 @@ This firmware is for **Walnut Block1 Rev 1.2** boards only.
 3. In Mission Planner, open **Setup > Install Firmware** and click **Load custom firmware**. Choose the file you downloaded.
 4. Connect, then set up and calibrate the aircraft before you fly.
 
+For ports, wiring and first setup, see the user manual: [PDF](docs/manual/walnut-block1-rev1.2-user-manual-edition1.pdf) or [web version](docs/manual/walnut-block1-rev1.2-user-manual.md).
+
 **Already flying with CUAV X7 firmware?** Follow the [upgrade guide](docs/upgrading-from-cuav-x7.md). It also has the steps for QGroundControl.
 
 > [!WARNING]
