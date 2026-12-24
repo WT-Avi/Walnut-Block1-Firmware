@@ -1,11 +1,8 @@
----
-title: "Walnut Block1 Autopilot, Rev 1.2: User Manual"
-subtitle: "Edition 1 · December 2026"
-author: "WTech Avionics"
-lang: en
----
+<img src="images/walnut-emblem.png" alt="Walnut Autopilot emblem" width="240">
 
-![](images/walnut-emblem.png){width=30%}
+# Walnut Block1 Autopilot, Rev 1.2: User Manual
+
+Edition 1 · December 2026 · WTech Avionics
 
 This manual covers the Walnut Block1 autopilot, hardware revision 1.2.
 
