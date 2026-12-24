@@ -1,5 +1,9 @@
 # Walnut Block1 Rev 1.2 user manual: changelog
 
+## Edition 1.2 (December 2026)
+
+- Edition 1.2: SERIAL5 now says it is not available on Rev 1.2 and names the ports to use instead.
+
 ## Edition 1.1 (December 2026)
 
 - Edition 1.1: wording updates only.

@@ -2,7 +2,7 @@
 
 # Walnut Block1 Autopilot, Rev 1.2: User Manual
 
-Edition 1.1 · December 2026 · WTech Avionics
+Edition 1.2 · December 2026 · WTech Avionics
 
 This manual covers the Walnut Block1 autopilot, hardware revision 1.2.
 
@@ -181,7 +181,7 @@ The SW1 and SW2 push-buttons are on the left side of the case and are for servic
 | SERIAL2 | TELEM2 |
 | SERIAL3 | GPS1 |
 | SERIAL4 | GPS2 |
-| SERIAL5 | Not usable |
+| SERIAL5 | Not available on Rev 1.2. Use TELEM1, TELEM2, GPS1 or GPS2. |
 | SERIAL6 | DEBUG |
 
 **Battery monitor.** The Walnut firmware defaults to the analog module on POWER1 (BATT\_MONITOR 4, BATT\_VOLT\_PIN 16, BATT\_CURR\_PIN 17). For a Holybro PM02 V3, set BATT\_VOLT\_MULT 18.182 and BATT\_AMP\_PERVLT 36.364. For any module, check voltage and current against a meter. For a CAN power module on POWER2, set BATT\_MONITOR to 8.
@@ -226,7 +226,7 @@ Do these in order, in Mission Planner (Setup, Mandatory Hardware) or QGroundCont
 | --- | --- |
 | Shared board ID | Ground stations may show another board's name and offer the wrong firmware. Load the Walnut firmware as a custom file (section 11). |
 | Do not go back to the legacy firmware | Its compass settings are wrong for the Walnut, so the built-in compasses will not calibrate. |
-| SERIAL5 | Not usable |
+| SERIAL5 | Not available on Rev 1.2. Use TELEM1, TELEM2, GPS1 or GPS2. |
 | No servo rail voltage reading | The firmware cannot show the servo rail voltage |
 | No IMU heater | No temperature control of the IMUs |
 | DSM | DSM satellite receivers are not supported; use PPM or SBUS on the RC row of the servo header |
