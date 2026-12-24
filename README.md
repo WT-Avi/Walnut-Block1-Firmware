@@ -6,8 +6,6 @@ Official firmware for the Walnut Block1 autopilot by WTech Avionics. The Walnut 
 
 <p align="center"><img src="docs/images/walnut-block1-case.png" alt="Walnut Block1 in its case (computer drawing)" width="640"></p>
 
-> **Status:** the first release is being prepared. The firmware files will appear on the [Releases page](https://github.com/WT-Avi/Walnut-Block1-Firmware/releases) when it is ready.
-
 ## Which file do I need?
 
 This firmware is for **Walnut Block1 Rev 1.2** boards only.
