@@ -2,7 +2,7 @@
 # WTech Avionics Walnut Block1 Rev 1.2 bootloader. This file is derived from
 # ArduPilot CUAV-X7 hwdef-bl.dat (GPL-3.0).
 # Modified by WTech Avionics, December 2026. Licensed under GPL-3.0.
-# Board ID kept at CUAV-X7 (1010) until WTech has its own.
+# Shared board ID (1010) until WTech has its own.
 
 # MCU class and specific type
 MCU STM32H7xx STM32H743xx

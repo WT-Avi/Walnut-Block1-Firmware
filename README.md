@@ -24,14 +24,14 @@ This firmware is for **Walnut Block1 Rev 1.2** boards only.
 
 For ports, wiring and first setup, see the user manual: [PDF](docs/manual/walnut-block1-rev1.2-user-manual-edition1.pdf) or [web version](docs/manual/walnut-block1-rev1.2-user-manual.md).
 
-**Already flying with CUAV X7 firmware?** Follow the [upgrade guide](docs/upgrading-from-cuav-x7.md). It also has the steps for QGroundControl.
+**Already flying with the legacy firmware?** Follow the [upgrade guide](docs/upgrading-from-legacy-firmware.md). It also has the steps for QGroundControl.
 
 > [!WARNING]
-> Always use **Load custom firmware**. Do not use the automatic firmware buttons in Mission Planner or QGroundControl. Your ground station sees the Walnut Block1 as a CUAV X7, so those buttons install CUAV X7 firmware, which has the wrong compass settings for the Walnut.
+> Always use **Load custom firmware**. Do not use the automatic firmware buttons in Mission Planner or QGroundControl. Your ground station may show the Walnut Block1 under another board's name, so those buttons install the wrong firmware, which has the wrong compass settings for the Walnut.
 
-## What is different from CUAV X7 firmware
+## What is different from the legacy firmware
 
-Early Walnut Block1 boards were supplied with CUAV X7 firmware, which does not have the right settings for the Walnut's sensors. This firmware:
+Early Walnut Block1 boards were supplied with legacy firmware, which does not have the right settings for the Walnut's sensors. This firmware:
 
 - sets the right direction for both built-in compasses, so they calibrate normally
 - leaves out settings for parts the Walnut does not have, such as the IMU heater
@@ -51,4 +51,4 @@ Issues are public, so please do not post private details there.
 
 ArduPilot and the board files here are free software under the [GNU General Public License, version 3](LICENSE). They come with no warranty. You are responsible for setting up, testing and flying your aircraft safely and lawfully.
 
-ArduPilot is made by the ArduPilot development team and community. WTech Avionics is not part of the ArduPilot project. CUAV and X7 are names of their owner.
+ArduPilot is made by the ArduPilot development team and community. WTech Avionics is not part of the ArduPilot project.

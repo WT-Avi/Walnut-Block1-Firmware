@@ -14,7 +14,7 @@ MCU STM32H7xx STM32H743xx
 # crystal frequency
 OSCILLATOR_HZ 16000000
 
-# board ID. Uses the CUAV-X7 ID (1010) until WTech has its own.
+# board ID. Shared ID (1010) until WTech has its own.
 # See Tools/AP_Bootloader/board_types.txt
 APJ_BOARD_ID AP_HW_CUAV_X7_PRO
 
@@ -26,7 +26,7 @@ STM32_ST_USE_TIMER 2
 # bootloader takes first sector
 FLASH_RESERVE_START_KB 128
 
-# order of UARTs (and USB). Kept identical to CUAV-X7 so that SERIALn
+# order of UARTs (and USB). Kept as in ArduPilot's original board files so that SERIALn
 # parameters carry over.
 #   SERIAL0 USB, SERIAL1 TELEM1, SERIAL2 TELEM2, SERIAL3 GPS1,
 #   SERIAL4 UART4, SERIAL5 UART8 (cannot receive on Rev 1.2), SERIAL6 DEBUG, SERIAL7 USB2
@@ -185,14 +185,14 @@ PB4 TIM3_CH1 TIM3 RCININT PULLDOWN LOW
 PA0 BATT_VOLTAGE_SENS ADC1 SCALE(1)
 PA1 BATT_CURRENT_SENS ADC1 SCALE(1)
 
-# second battery monitor inputs (not in the CUAV-X7 file; no connector on Rev 1.2)
+# second battery monitor inputs (not in ArduPilot's original board files; no connector on Rev 1.2)
 PA2  BATT2_VOLTAGE_SENS ADC1 SCALE(1)
 PF11 BATT2_CURRENT_SENS ADC1 SCALE(1)
 
 # ADC port (3.3 V and 6.6 V inputs)
 PC4 SPARE1_ADC1 ADC1 SCALE(1)
 
-# Note that this should be SCALE(2), but kept as CUAV-X7 so existing setups match
+# Note that this should be SCALE(2), but kept as in ArduPilot's original board files so existing setups match
 PA4 SPARE2_ADC1 ADC1 SCALE(1)
 
 PF12 RSSI_IN ADC1 SCALE(1)
@@ -240,7 +240,7 @@ SPIDEV rm3100         SPI2 DEVID2  RM3100_CS       MODE3  1*MHZ  1*MHZ
 BARO MS5611 SPI:ms5611_imu
 BARO MS5611 SPI:ms5611_board
 
-# IMUs. Rotations as in the CUAV-X7 file; the first three were checked on a
+# IMUs. Rotations as in ArduPilot's original board files; the first three were checked on a
 # Rev 1.2 board. ArduPilot uses the first three found. The second ICM-20689 is
 # probed last, so it is only used if one of the first three is missing. Its
 # rotation has not been measured.

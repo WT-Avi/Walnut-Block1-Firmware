@@ -1,6 +1,6 @@
-# Upgrading from CUAV X7 firmware
+# Upgrading from the legacy firmware
 
-Early Walnut Block1 boards were supplied with firmware written for the CUAV X7. The Walnut's two built-in compasses do not calibrate correctly with it. The Walnut Block1 firmware fixes this, and we ask all Rev 1.2 users to install it.
+Early Walnut Block1 boards were supplied with legacy firmware that was not made for the Walnut. The Walnut's two built-in compasses do not calibrate correctly with it. The Walnut Block1 firmware fixes this, and we ask all Rev 1.2 users to install it.
 
 ## What you need
 
@@ -20,7 +20,7 @@ Early Walnut Block1 boards were supplied with firmware written for the CUAV X7. 
 ## 2. Load the Walnut firmware
 
 > [!WARNING]
-> Do not use the automatic firmware buttons. They install CUAV X7 firmware, which undoes this fix.
+> Do not use the automatic firmware buttons. They install the wrong firmware, which undoes this fix.
 
 **Mission Planner**
 

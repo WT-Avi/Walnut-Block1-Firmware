@@ -10,7 +10,7 @@ The [`Walnut-Block1`](Walnut-Block1) folder holds the ArduPilot board files for 
 
 These files are derived from ArduPilot's CUAV-X7 board files and are licensed under [GPL-3.0](../LICENSE).
 
-## Changes from the CUAV-X7 files
+## Changes from ArduPilot's original board files
 
 - IST8310 compass: rotation set to `ROTATION_YAW_90`, and the generic probe on the internal bus turned off so that this rotation is used.
 - RM3100 compass: Z axis mirrored with `AP_RM3100_REVERSAL_MASK 4`.
@@ -19,7 +19,7 @@ These files are derived from ArduPilot's CUAV-X7 board files and are licensed un
 - Second battery monitor inputs added.
 - Default battery monitor set to analog on POWER1 (`BATT_MONITOR 4`).
 
-Serial port order, I2C bus order and output numbering are the same as in those files, so port and output numbers do not change. The board ID is shared with the CUAV X7 (1010) for now, which is why ground stations show the board as a CUAV X7.
+Serial port order, I2C bus order and output numbering are the same as in those files, so port and output numbers do not change. The board ID (1010) is shared with another board for now, which is why ground stations may show the Walnut Block1 under another board's name.
 
 ## What the release was built with
 
@@ -27,7 +27,7 @@ Serial port order, I2C bus order and output numbering are the same as in those f
 |---|---|
 | ArduPilot | Plane-4.7.3 and Copter-4.7.3, commit [`d9c5097c3d8333435712ffed86bca8ce00c4bb46`](https://github.com/ArduPilot/ardupilot/commit/d9c5097c3d8333435712ffed86bca8ce00c4bb46) |
 | Compiler | GNU Arm Embedded Toolchain 10-2020-q4-major (GCC 10.2.1) |
-| Bootloader | ArduPilot's CUAV-X7 bootloader, unchanged |
+| Bootloader | ArduPilot's original bootloader for this board ID, unchanged |
 
 ## Build it yourself
 
