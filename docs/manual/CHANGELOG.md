@@ -1,5 +1,9 @@
 # Walnut Block1 Rev 1.2 user manual: changelog
 
+## Edition 1.1 (December 2026)
+
+- Edition 1.1: wording updates only.
+
 ## Edition 1 (December 2026)
 
 - First public edition.

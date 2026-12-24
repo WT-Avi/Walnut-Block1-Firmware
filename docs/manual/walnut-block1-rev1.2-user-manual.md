@@ -2,7 +2,7 @@
 
 # Walnut Block1 Autopilot, Rev 1.2: User Manual
 
-Edition 1 · December 2026 · WTech Avionics
+Edition 1.1 · December 2026 · WTech Avionics
 
 This manual covers the Walnut Block1 autopilot, hardware revision 1.2.
 
@@ -139,7 +139,7 @@ The SW1 and SW2 push-buttons are on the left side of the case and are for servic
 ## 8. Important warnings
 
 - **5 V logic.** The TELEM1, TELEM2, GPS1, GPS2 and DEBUG ports and the PWM outputs use 5 V logic. Any device on these ports, GPS modules included, must accept 5 V logic. Do not connect a 3.3 V-only device (for example many companion computers, USB-to-serial adapters and serial radio receivers) to them. A DroneCAN GPS on a CAN port is an alternative: the CAN bus does not depend on the logic level.
-- **Firmware.** Use only the Walnut-Block1 firmware from the download page in section 3. Do **not** use the automatic firmware buttons in Mission Planner or QGroundControl: they detect the board as a CUAV X7 and install CUAV X7 firmware, which has the wrong compass settings for the Walnut.
+- **Firmware.** Use only the Walnut-Block1 firmware from the download page in section 3. Do **not** use the automatic firmware buttons in Mission Planner or QGroundControl: ground stations may detect the board under another board's name and install the wrong firmware, which has the wrong compass settings for the Walnut.
 - **No heater.** The IMUs are not temperature-controlled.
 - **Power plugs.** POWER1 and POWER2 are JST-XH 2.5 mm, not the plugs used on most other autopilots' power modules. Use the WTech cable or adapter for your power module.
 - **Servo power.** The autopilot does not power the servos. Plug a separate BEC into the BEC row of the servo header.
@@ -224,8 +224,8 @@ Do these in order, in Mission Planner (Setup, Mandatory Hardware) or QGroundCont
 
 | Item | Effect |
 | --- | --- |
-| Board ID shared with the CUAV X7 | Ground stations call the board a CUAV X7 and may offer the wrong firmware. Load the Walnut firmware as a custom file (section 11). |
-| Do not use CUAV X7 firmware | Its compass settings are wrong for the Walnut, so the built-in compasses will not calibrate. |
+| Shared board ID | Ground stations may show another board's name and offer the wrong firmware. Load the Walnut firmware as a custom file (section 11). |
+| Do not go back to the legacy firmware | Its compass settings are wrong for the Walnut, so the built-in compasses will not calibrate. |
 | SERIAL5 | Not usable |
 | No servo rail voltage reading | The firmware cannot show the servo rail voltage |
 | No IMU heater | No temperature control of the IMUs |
