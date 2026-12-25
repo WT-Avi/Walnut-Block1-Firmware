@@ -37,6 +37,10 @@ Early Walnut Block1 boards were supplied with legacy firmware, which does not ha
 - leaves out settings for parts the Walnut does not have, such as the IMU heater
 - shows **Walnut-Block1** as the board name
 
+## Flight results
+
+Walnut 1.1 flew about as steadily as an FMUv6C-standard autopilot on a fixed-wing turbojet-powered aircraft. Read the [flight benchmark](docs/test-reports/walnut-1.1-flight-benchmark.pdf) (PDF). These flights used Walnut 1.1 with the legacy firmware. We will add more results as flights are completed.
+
 ## Source code
 
 The firmware is ArduPilot 4.7.3 built with the Walnut Block1 board files in [`hwdef`](hwdef/README.md). That page lists the exact ArduPilot version, the compiler and the build commands.
