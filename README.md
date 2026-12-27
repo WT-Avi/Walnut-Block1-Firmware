@@ -40,6 +40,20 @@ Early Walnut Block1 boards were supplied with legacy firmware, which does not ha
 ## Flight results
 
 Walnut 1.1 flew about as steadily as an FMUv6C-standard autopilot on a fixed-wing turbojet-powered aircraft. Read the [flight benchmark](docs/test-reports/walnut-1.1-flight-benchmark.pdf) (PDF). These flights used Walnut 1.1 with the legacy firmware. We will add more results as flights are completed.
+## Environmental standard
+
+The Walnut Block1 Rev 1.2 hardware has been **assessed by analysis** against MIL-STD-810H Change 1. It has not been tested in a lab. Lab qualification is planned for a later hardware revision.
+
+| Method | Test | Level | Rev 1.2 result |
+|---|---|---|---|
+| 501.7 | High temperature, storage | 71 °C, daily cycle | Meets by analysis |
+| 501.7 | High temperature, operating | 49 °C air, daily cycle | Not met: hot climates need added cooling, such as a finned case or a fan |
+| 502.7 | Low temperature | −40 °C operating, −46 °C storage | Not met: some connectors and switches are rated only to −25 °C and −20 °C |
+| 513.8 | Acceleration | 16.5 G forward operating, 18 G structural | Meets by analysis |
+| 514.8 | Vibration | 7.7 G rms random, 1 hour per axis | Meets by analysis |
+| 516.8 | Shock | 20 G functional shock, 122 cm drop in its box | Meets by analysis |
+
+"Meets by analysis" means the board was checked against the standard's levels on paper. It is not a test result.
 
 ## Source code
 
