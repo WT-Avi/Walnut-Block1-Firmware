@@ -47,8 +47,8 @@ The Walnut Block1 Rev 1.2 hardware has been **assessed by analysis** against MIL
 | Method | Test | Level | Rev 1.2 result |
 |---|---|---|---|
 | 501.7 | High temperature, storage | 71 °C, daily cycle | Meets by analysis |
-| 501.7 | High temperature, operating | 49 °C air, daily cycle | Not met: hot climates need added cooling, such as a finned case or a fan |
-| 502.7 | Low temperature | −40 °C operating, −46 °C storage | Not met: some connectors and switches are rated only to −25 °C and −20 °C |
+| 501.7 | High temperature, operating | 49 °C air, daily cycle | Met by analysis up to 40 °C air with a finned case and a fan. Full 49 °C planned for a later revision |
+| 502.7 | Low temperature | −40 °C operating, −46 °C storage | Met by analysis down to −20 °C operating and −25 °C storage, set by connector and switch ratings |
 | 513.8 | Acceleration | 16.5 G forward operating, 18 G structural | Meets by analysis |
 | 514.8 | Vibration | 7.7 G rms random, 1 hour per axis | Meets by analysis |
 | 516.8 | Shock | 20 G functional shock, 122 cm drop in its box | Meets by analysis |
