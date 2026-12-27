@@ -2,7 +2,7 @@
 
 # Walnut Block1 Autopilot, Rev 1.2: User Manual
 
-Edition 1.2 · December 2026 · WTech Avionics
+Edition 1.3 · December 2026 · WTech Avionics
 
 This manual covers the Walnut Block1 autopilot, hardware revision 1.2.
 
@@ -76,6 +76,18 @@ The contents of your kit are listed on your order. The picture below shows a typ
 | Logic level of the TELEM, GPS and DEBUG ports and the PWM outputs | **5 V** (see section 8) |
 
 The servo rail does not power the autopilot. Connect at least one power module (POWER1 or POWER2) for flight. USB power is for bench work only.
+
+**Environmental limits.** The temperature, acceleration, vibration and shock limits were assessed by analysis against MIL-STD-810H Change 1. They have not been lab tested. Keep the unit inside them. The electromagnetic interference row is different: it has not been tested or assessed at all.
+
+| Condition | Limit |
+| --- | --- |
+| Cold, operating | Down to −20 °C (limited by the switches) |
+| Cold, storage | Down to −25 °C (limited by the connectors) |
+| Hot, operating (provisional) | Up to about 40 °C air temperature, in the finned case with cooling air flowing over it. This limit is provisional until the supply current has been measured. |
+| Acceleration | 16.5 G forward, operating |
+| Vibration | 7.7 G rms |
+| Shock | 20 G, functional |
+| Electromagnetic interference (MIL-STD-461G, aircraft, safety-critical) | **Not tested.** The test levels are a 200 V/m radiated field, plus conducted, cable injection, transient and 8 kV ESD tests. These can only be shown by a lab test, planned for a later revision with the power unit. |
 
 ## 7. Ports and pinouts
 
