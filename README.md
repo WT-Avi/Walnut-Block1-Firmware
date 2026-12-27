@@ -52,6 +52,7 @@ The Walnut Block1 Rev 1.2 hardware has been **assessed by analysis** against MIL
 | 513.8 | Acceleration | 16.5 G forward operating, 18 G structural | Meets by analysis |
 | 514.8 | Vibration | 7.7 G rms random, 1 hour per axis | Meets by analysis |
 | 516.8 | Shock | 20 G functional shock, 122 cm drop in its box | Meets by analysis |
+| MIL-STD-461G | Electromagnetic interference, aircraft, safety-critical | 200 V/m radiated field; conducted, cable injection, transient and 8 kV ESD tests | Not tested. These can only be shown by a lab test, planned for a later revision with the power unit |
 
 "Meets by analysis" means the board was checked against the standard's levels on paper. It is not a test result.
 
