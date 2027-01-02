@@ -2,7 +2,7 @@
 
 # Walnut Block1 Autopilot, Rev 1.2: User Manual
 
-Edition 1.3 · December 2026 · WTech Avionics
+Edition 1.4 · January 2027 · WTech Avionics
 
 This manual covers the Walnut Block1 autopilot, hardware revision 1.2.
 
@@ -71,11 +71,16 @@ The contents of your kit are listed on your order. The picture below shows a typ
 | Item | Value |
 | --- | --- |
 | POWER1 and POWER2 input | Regulated 5 V supply (5.0–5.3 V) |
+| 5 V supply in flight | Keep the autopilot's 5 V at or above 4.75 V at all times, including short dips when radios or servos draw current. |
 | USB input | 5 V, bench use only |
 | Servo rail | Not limited or regulated by the autopilot. Use a voltage that suits your servos. A maximum voltage for the rail is not published yet. |
 | Logic level of the TELEM, GPS and DEBUG ports and the PWM outputs | **5 V** (see section 8) |
 
 The servo rail does not power the autopilot. Connect at least one power module (POWER1 or POWER2) for flight. USB power is for bench work only.
+
+**Powering devices from the ports.** The 5 V pin on each JST-GH port is for low-current devices such as GPS modules, compasses, airspeed sensors and low-power telemetry radios. High-power telemetry radios (1 W class, which can draw about 1 A while sending), video transmitters, companion computers and other high-current devices need their own 5 V supply: connect only the port's signal and GND wires to them.
+
+**Logic levels.** The TELEM, GPS and DEBUG ports use 5 V logic (section 8). If a radio uses 3.3 V logic, check in its own manual that its serial input accepts 5 V, or fit a level shifter.
 
 **Environmental limits.** The temperature, acceleration, vibration and shock limits were assessed by analysis against MIL-STD-810H Change 1. They have not been lab tested. Keep the unit inside them. The electromagnetic interference row is different: it has not been tested or assessed at all.
 
@@ -177,7 +182,7 @@ The SW1 and SW2 push-buttons are on the left side of the case and are for servic
 | GPS with compass, safety switch, buzzer (5 V logic) | GPS1 |
 | DroneCAN GPS or airspeed sensor | CAN1 (enabled by default) or CAN2 |
 | I2C airspeed sensor | Any I2C port except I2C3 if the sensor uses address 0x0E |
-| Telemetry radio (5 V logic) | TELEM1 |
+| Telemetry radio (5 V logic) | TELEM1. Power a high-power radio from its own 5 V supply. |
 | RC receiver (PPM or SBUS) | RC row of the servo header, with the 3-pin lead |
 | Servo BEC | BEC row of the servo header |
 | Servos and ESC | Rows 1–8 (MAIN 1–8) and 9–14 (AUX 9–14); set each with SERVOn\_FUNCTION |
