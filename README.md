@@ -41,7 +41,7 @@ Early Walnut Block1 boards were supplied with legacy firmware, which does not ha
 
 Walnut 1.1 flew about as steadily as an FMUv6C-standard autopilot on a fixed-wing turbojet-powered aircraft. Read the [flight benchmark](docs/test-reports/walnut-1.1-flight-benchmark.pdf) (PDF). These flights used Walnut 1.1 with the legacy firmware. We will add more results as flights are completed.
 
-On a heavy octocopter, Walnut 1.2 held its position in Loiter within 0.3 m and its height within 0.1 m with the sticks let go, about as tightly as a leading commercial unit on the same aircraft. Read the [octocopter flight benchmark](docs/test-reports/walnut-1.2-flight-benchmark.pdf) (PDF).
+On a heavy octocopter, Walnut 1.2 held its position in Loiter within 0.3 m and its height within 0.1 m with the sticks let go, about as tightly as a leading commercial unit on the same aircraft. It also flew an automatic waypoint mission and landed itself within 1 m of home. Read the [octocopter flight benchmark](docs/test-reports/walnut-1.2-flight-benchmark.pdf) (PDF).
 
 ## Environmental standard
 
